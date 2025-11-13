@@ -37,7 +37,7 @@
 <p align="left">
   <a href="/">
   <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=Dyplay&theme=highcontrast&show_icons=true" />
-    <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dyplay&theme=highcontrast&hide_border=true" />
+    <img width="49.5%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dyplay&langs_count=10&layout=compact&theme=chartreuse-dark" />
   </a>
 </p>
 <br>
